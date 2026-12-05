@@ -3,9 +3,9 @@
 I'm currently studying compsci (joint major in data science) @ Concordia University (Montreal)
 
 
-1st Place in Numeric Reasoning (by WoodWideAI) @ NexHacks (CMU)
-Best Use of Snowflake @ HackMcWICS 26 (McGill University)
-2nd Place Hex API + Best Domain Name @ YHack 26 (Yale University)
+1st Place in Numeric Reasoning (by WoodWideAI) @ NexHacks (CMU)  
+Best Use of Snowflake @ HackMcWICS 26 (McGill University)  
+2nd Place Hex API + Best Domain Name @ YHack 26 (Yale University)  
 1st Place Overall @ NSBEHacks 2024 (University of Toronto)
 
 prev HackConcordia Co-President for CONUHACKS X
