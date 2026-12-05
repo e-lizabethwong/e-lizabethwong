@@ -1,8 +1,14 @@
 ## Hi there 👋 I'm 'e-lizabeth' (like an e-mail haha!)
 
-I'm currently studying compsci (joint major in data science) @ Concordia University (Montreal) and HackConcordia's Co-President!
+I'm currently studying compsci (joint major in data science) @ Concordia University (Montreal)
 
-visit us at: http://hackconcordia.io/ to stay in the loop!
+
+1st Place in Numeric Reasoning (by WoodWideAI) @ NexHacks (CMU)
+Best Use of Snowflake @ HackMcWICS 26 (McGill University)
+2nd Place Hex API + Best Domain Name @ YHack 26 (Yale University)
+1st Place Overall @ NSBEHacks 2024 (University of Toronto)
+
+prev HackConcordia Co-President for CONUHACKS X
 
 <!--
 **e-lizabethwong/e-lizabethwong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
